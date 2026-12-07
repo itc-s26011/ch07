@@ -1,6 +1,6 @@
 :root {
-  --main-color: #b91c1c;   /* 首里城の赤 */
-  --bg-color: #fff8f0;
+  --main-color: #008c9e;   /* 海をイメージした青緑 */
+  --bg-color: #fffaf0;     /* 明るいクリーム色 */
   --text-color: #222222;
 }
 
@@ -34,7 +34,11 @@ body {
 /* ★⑦ 穴埋め：ヘッダーに背景画像（images/cover.webp）を設定してみよう
    ここは自分で書く！ ヒントは教科書 p.277（7-2「CSSで装飾しよう」） */
 .site-header {
-
+background-image: url("images/cover.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 300px;
 }
 
 .container {
@@ -91,7 +95,7 @@ h2 {
   margin-top: 12px;
   font-weight: bold;
 }
-.contact input,
+.contact input:not([type="checkbox"]),
 .contact textarea {
   width: 100%;
   padding: 8px;

@@ -22,13 +22,13 @@
   <!-- ★① スポットの名前を、自分のおすすめの場所に変える（背景画像は ★⑦ で CSS から） -->
   <header class="site-header">
     <h1>わたしのおすすめスポット</h1>
-    <p>首里城公園（那覇市）</p>
+    <p>瀬長島ウミカジテラス</p>
   </header>
 
   <main class="container">
     <section>
       <h2>どんな場所？</h2>
-      <p>首里城は、450年ほど続いた琉球王国のお城です。赤い瓦と石垣がきれいで、高台から那覇の街も見わたせます。正殿は復元工事が進んでいて、今しか見られない姿を見に行くのもおすすめです。</p>
+      <p>瀬長島西海岸の斜面に広がる、白い建物が段々に並ぶアイランドリゾート型の観光・ショッピング施設です！</p>
     </section>
 
     <section>
@@ -36,13 +36,13 @@
       <!-- PC では「表」と「地図」が横並び、スマホでは縦並び（CSS の @media） -->
       <div class="location">
         <table class="info">
-          <tr><th>住所</th><td>沖縄県那覇市首里金城町1-2</td></tr>
-          <tr><th>アクセス</th><td>ゆいレール「首里駅」から歩いて約15分</td></tr>
-          <tr><th>開園時間</th><td><a href="https://www.oki-park.jp/shurijo/">公式サイト</a>で確認</td></tr>
+          <tr><th>住所</th><td>沖縄県豊見城市瀬長174-6</td></tr>
+          <tr><th>アクセス</th><td>那覇空港から車で約10〜15分</td></tr>
+          <tr><th>開園時間</th><td><a href="https://www.umikajiterrace.com/">公式サイト</a>で確認</td></tr>
         </table>
         <!-- ★② Google マップ →「共有」→「地図を埋め込む」→「HTML をコピー」して、ここに貼る -->
         <div class="map">
-          <iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3579.37!2d127.71938!3d26.216999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2s!5e0!3m2!1sja!2sjp!4v1796004996259!5m2!1sja!2sjp" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" title="首里城公園の地図"></iframe>
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4945.040432154874!2d127.63924767833782!3d26.176593795639533!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x34e5681e893b714d%3A0xa5360835fe2d83b8!2z54Cs6ZW35bO2IOOCpuODn-OCq-OCuOODhuODqeOCuQ!5e0!3m2!1sja!2sjp!4v1796612343836!5m2!1sja!2sjp" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
         </div>
       </div>
     </section>
@@ -51,34 +51,52 @@
       <h2>動画で見る</h2>
       <!-- ★③ YouTube →「共有」→「埋め込む」→「コピー」して、ここに貼る -->
       <div class="video">
-        <iframe width="560" height="315" src="https://www.youtube.com/embed/fMQFsWXdyEw" title="首里城公園PV（60s）" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/8lRNQ-bulhc?si=j48NSCXwM35cxH7z" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
       </div>
-      <p class="note">動画：首里城公園 公式チャンネル「首里城公園PV（60s）」</p>
+      <p class="note">動画：瀬長島ウミカジテラス</p>
     </section>
 
     <section>
       <h2>お問い合わせ</h2>
       <!-- ★④ 03-form で作ったフォームを持ってきてOK -->
-      <form class="contact" action="thanks.html" method="get">
-        <label for="name">お名前</label>
-        <input type="text" id="name" name="name" required>
+      <!-- お問い合わせフォーム -->
+<form class="contact" action="thanks.html" method="get">
 
-        <label for="email">メールアドレス</label>
-        <input type="email" id="email" name="email" required>
+    <label for="name">お名前</label>
+    <input id="name" type="text" name="name"
+           placeholder="例：大本真奈美" required>
 
-        <label for="message">メッセージ</label>
-        <textarea id="message" name="message" rows="5"></textarea>
+    <label for="email">メールアドレス</label>
+    <input id="email" type="email" name="email"
+           placeholder="例：example@mail.com" required>
 
-        <button type="submit">送信する</button>
-      </form>
+    <label for="question">ご質問内容</label>
+    <select id="question" name="question">
+        <option value="item">商品の質問</option>
+        <option value="shop">お店について</option>
+        <option value="other">その他</option>
+    </select>
 
+    <label for="message">ご意見・ご質問</label>
+    <textarea id="message" name="message"></textarea>
+
+    <label class="check">
+        <input type="checkbox" name="agree" value="yes" required>
+        個人情報の取り扱いに同意する
+    </label>
+
+    <button type="submit">送信する</button>
+
+</form>
       <!-- ★⑤ mailto：押すとメールアプリが開く。example.com は「例」専用のドメインなので、実際には届かない -->
-      <p class="mail">メールでも受け付けています：<a class="btn" href="mailto:info@example.com?subject=おすすめスポットについて">メールで問い合わせる</a></p>
-    </section>
-  </main>
-
+      <p class="mail">
+    メールでも受け付けています：
+    <a class="btn" href="mailto:info@example.com?subject=瀬長島ウミカジテラスについて">
+        メールで問い合わせる
+    </a>
+</p>
   <footer class="site-footer">
-    <small>&copy; 2026 わたしのおすすめスポット ／ 画像：ChatGPT で生成</small>
-  </footer>
+    <small>&copy; 2026 瀬長島ウミカジテラス ／ 画像：ChatGPT で生成</small>
+</footer>
 </body>
 </html>
